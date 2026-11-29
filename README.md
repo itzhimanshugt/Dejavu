@@ -2,11 +2,12 @@
 
 Code Fuzion 2026 · Problem H1. Team: Himu, Akshit.
 
+[![Live demo: Streamlit](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://dejavu-app.streamlit.app/)
 [![Presentation: Google Slides](https://img.shields.io/badge/Presentation-Google%20Slides-F4B400?style=for-the-badge&logo=googleslides&logoColor=white)](https://docs.google.com/presentation/d/1BieqYt_MI-uyUomuhTEzMNc8Ry7moW7Ycb1dXhnDkGI/edit?usp=sharing)
 
 Dejavu takes a batch of Python, C++ and Java submissions and ranks every pair by how likely the two share an original solution. It still catches copies after variables are renamed, functions are reordered, loops become recursion, or an AI rewrites the code. It does this by comparing **code structure, not text**, and it needs no LLM: 300 submissions take about 1–2 seconds on a laptop.
 
-**Live demo:** _link added after deploy (issue #4)_
+**Live demo:** https://dejavu-app.streamlit.app/ (the free plan sleeps when idle: the first visit may take about 30 s to wake it)
 
 ## The idea in one example
 
