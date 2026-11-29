@@ -174,6 +174,7 @@ Universities have used MOSS, JPlag and Dolos for years. They all compare structu
 ## Limitations
 
 - Only files in the same language are compared, so a Python solution translated into Java is not caught.
+- An inverted condition (`if n < 2` rewritten as `if n >= 2` with the branches swapped) lowers a copy's score but does not hide it: 0.45 on the prime-counting example, against 0.15 for the strongest honest Python pair. Treating all comparisons as one token raised it to 0.58 but pushed the C++ separation margin below the test floor, so it was left out.
 - The test set is small (3 problems) and hand-written. Thresholds may need tuning on the real data.
 - A heavy rewrite that changes the algorithm itself, such as a hash map replaced by sorting, is treated as a different solution. That is by design.
 
